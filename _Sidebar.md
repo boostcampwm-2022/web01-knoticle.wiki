@@ -2,16 +2,16 @@
 ## 📌Team
 - [Notion](https://glaze-lavender-37c.notion.site/Knoticle-256a16714181452eaf3e288b45c9da3b)
 - [팀 소개]()
-- [🏝그라운드 룰](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
-- [👨‍💻컨벤션](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%A3%B0)
+- [🏝그라운드 룰](https://glaze-lavender-37c.notion.site/9aaba806028e4fbdb4a28b5e8b666acc)
+- [👨‍💻컨벤션](https://glaze-lavender-37c.notion.site/c058f19634654192a22b31929aae8c6c)
 
 ## Project
-- [기획서]()
-- [기술스택]()
-- [FeatureList]()
-- [📆개발 일정]()
-- [🗂️ERD]()
-- [🧮API 명세서]()
+- [기획서](https://glaze-lavender-37c.notion.site/1-d2a49a14b83046839a6319d10050ce46)
+- [기술스택](https://glaze-lavender-37c.notion.site/b92c7f82cab8487eb6e3c3427379fb4e)
+- [FeatureList](https://glaze-lavender-37c.notion.site/Feature-List-6809ebdbc1e4462cbf8221a77680f817)
+- [📆개발 일정](https://glaze-lavender-37c.notion.site/362c8052a2114c7e83e6ec0f7a8462c6)
+- [🗂️ERD](https://glaze-lavender-37c.notion.site/ERD-4da524743d7d48da88b855140fae2a9b)
+- [🧮API 명세서](https://documenter.getpostman.com/view/23709040/2s8YmKR3db)
 
 ## 🏃‍♀️스프린트
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)

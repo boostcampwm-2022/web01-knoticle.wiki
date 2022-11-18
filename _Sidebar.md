@@ -23,7 +23,7 @@
 
 ## 팀 회고 및 개인 회고
 - [1주차]()
-- [2주차]()
+- [2주차](https://glaze-lavender-37c.notion.site/11a0c294baf94344b8ce1def0b0caa4e)
 - [3주차]()
 - [4주차]()
 - [5주차]()

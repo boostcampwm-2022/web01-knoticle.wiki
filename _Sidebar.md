@@ -7,6 +7,7 @@
 
 ## Project
 - [기획서](https://glaze-lavender-37c.notion.site/1-d2a49a14b83046839a6319d10050ce46)
+- [피그마](https://www.figma.com/file/Xp3xTI2bfkXKmhhbaJ4vlO/Knote?node-id=3%3A7&t=VT4JTCrCUShIiy9P-0)
 - [기술스택](https://glaze-lavender-37c.notion.site/b92c7f82cab8487eb6e3c3427379fb4e)
 - [FeatureList](https://glaze-lavender-37c.notion.site/Feature-List-6809ebdbc1e4462cbf8221a77680f817)
 - [📆개발 일정](https://glaze-lavender-37c.notion.site/362c8052a2114c7e83e6ec0f7a8462c6)

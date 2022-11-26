@@ -2,7 +2,7 @@
 ## 📌Team
 - [Notion](https://glaze-lavender-37c.notion.site/Knoticle-256a16714181452eaf3e288b45c9da3b)
 - [팀 소개]()
-- [🏝그라운드 룰](https://glaze-lavender-37c.notion.site/9aaba806028e4fbdb4a28b5e8b666acc)
+- [🏝그라운드 룰](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [👨‍💻컨벤션](https://glaze-lavender-37c.notion.site/c058f19634654192a22b31929aae8c6c)
 
 ## Project

@@ -16,17 +16,12 @@
 ## 🏃‍♀️ 스프린트
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
-- [4주차]()
-- [5주차]()
-- [6주차]()
+
 
 ## 팀 회고 및 개인 회고
 - [1주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [3주차]()
-- [4주차]()
-- [5주차]()
-- [6주차]()
+- [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ## 데일리 스크럼 및 회의록
 #### 1주차

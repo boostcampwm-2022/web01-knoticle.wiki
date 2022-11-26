@@ -6,7 +6,7 @@
 
 ## 🗃 Project
 - [💡 기획서](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%92%A1-%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [💻 기술스택](https://glaze-lavender-37c.notion.site/b92c7f82cab8487eb6e3c3427379fb4e)
+- [💻 기술스택](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [🎨 Figma](https://www.figma.com/file/Xp3xTI2bfkXKmhhbaJ4vlO/Knoticle?node-id=3%3A7)
 - [📈 Backlog](https://docs.google.com/spreadsheets/d/1WxzeQ5O1JbJEZDaNeZUr9Gl2iz_-f2kOSuQ6UtW4P88/edit#gid=0)
 - [📆 개발 일정](https://glaze-lavender-37c.notion.site/362c8052a2114c7e83e6ec0f7a8462c6)

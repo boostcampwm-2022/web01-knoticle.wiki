@@ -33,11 +33,11 @@
 
 
 #### 2주차
-- [Day01]()
-- [Day02]()
-- [Day03]()
-- [Day04]()
-- [Day05]()
+- [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day04](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
 #### 3주차

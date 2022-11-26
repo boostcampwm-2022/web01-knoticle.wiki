@@ -28,7 +28,7 @@
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ## 🌞 데일리 스크럼
-#### 1주차
+#### 1️⃣주차
 - [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -36,7 +36,7 @@
 - [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
-#### 2주차
+#### 2️⃣주차
 - [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -44,28 +44,28 @@
 - [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W2D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
-#### 3주차
+#### 3️⃣주차
 - [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W3D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W3D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W3D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day04](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W3D4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W3D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-#### 4주차
+#### 4️⃣주차
 - [Day01]()
 - [Day02]()
 - [Day03]()
 - [Day04]()
 - [Day05]()
 
-#### 5주차
+#### 5️⃣주차
 - [Day01]()
 - [Day02]()
 - [Day03]()
 - [Day04]()
 - [Day05]()
 
-#### 6주차
+#### 6️⃣주차
 - [Day01]()
 - [Day02]()
 - [Day03]()

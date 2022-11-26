@@ -10,7 +10,7 @@
 - [🎨 Figma](https://www.figma.com/file/Xp3xTI2bfkXKmhhbaJ4vlO/Knoticle?node-id=3%3A7)
 - [📈 Backlog](https://docs.google.com/spreadsheets/d/1WxzeQ5O1JbJEZDaNeZUr9Gl2iz_-f2kOSuQ6UtW4P88/edit#gid=0)
 - [📆 개발 일정](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%93%86-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
-- [🗂️ ERD](https://glaze-lavender-37c.notion.site/ERD-4da524743d7d48da88b855140fae2a9b)
+- [🗂️ ERD](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%97%82%EF%B8%8F-ERD)
 - [🧮 API 명세서](https://documenter.getpostman.com/view/23709040/2s8YmKR3db)
 
 ## 🏃‍♀️ 스프린트

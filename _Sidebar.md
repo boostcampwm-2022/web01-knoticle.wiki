@@ -1,19 +1,19 @@
-# 📑[Knoticle](https://github.com/boostcampwm-2022/web01-knoticle/wiki)
-## 📌Team
-- [👨‍‍팀 소개](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- [🏝그라운드 룰](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [👨‍💻컨벤션](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+# 📑[ Knoticle](https://github.com/boostcampwm-2022/web01-knoticle/wiki)
+## 📌 Team
+- [👨‍‍ 팀 소개](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- [🏝 그라운드 룰](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [👨‍💻 컨벤션](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## Project
-- [💡기획서](https://glaze-lavender-37c.notion.site/1-d2a49a14b83046839a6319d10050ce46)
-- [피그마](https://www.figma.com/file/Xp3xTI2bfkXKmhhbaJ4vlO/Knoticle?node-id=3%3A7)
-- [기술스택](https://glaze-lavender-37c.notion.site/b92c7f82cab8487eb6e3c3427379fb4e)
-- [FeatureList](https://glaze-lavender-37c.notion.site/Feature-List-6809ebdbc1e4462cbf8221a77680f817)
-- [📆개발 일정](https://glaze-lavender-37c.notion.site/362c8052a2114c7e83e6ec0f7a8462c6)
-- [🗂️ERD](https://glaze-lavender-37c.notion.site/ERD-4da524743d7d48da88b855140fae2a9b)
-- [🧮API 명세서](https://documenter.getpostman.com/view/23709040/2s8YmKR3db)
+## 🗃 Project
+- [💡 기획서](https://glaze-lavender-37c.notion.site/1-d2a49a14b83046839a6319d10050ce46)
+- [💻 기술스택](https://glaze-lavender-37c.notion.site/b92c7f82cab8487eb6e3c3427379fb4e)
+- [Figma](https://www.figma.com/file/Xp3xTI2bfkXKmhhbaJ4vlO/Knoticle?node-id=3%3A7)
+- [Backlog](https://docs.google.com/spreadsheets/d/1WxzeQ5O1JbJEZDaNeZUr9Gl2iz_-f2kOSuQ6UtW4P88/edit#gid=0)
+- [📆 개발 일정](https://glaze-lavender-37c.notion.site/362c8052a2114c7e83e6ec0f7a8462c6)
+- [🗂️ ERD](https://glaze-lavender-37c.notion.site/ERD-4da524743d7d48da88b855140fae2a9b)
+- [🧮 API 명세서](https://documenter.getpostman.com/view/23709040/2s8YmKR3db)
 
-## 🏃‍♀️스프린트
+## 🏃‍♀️ 스프린트
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [3주차](https://glaze-lavender-37c.notion.site/e9fffc4379cf48f8b375710da003878a)
 - [4주차]()

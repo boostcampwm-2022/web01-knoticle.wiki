@@ -23,7 +23,7 @@
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
-## 데일리 스크럼 및 회의록
+## 데일리 스크럼
 #### 1주차
 - [Day01](https://glaze-lavender-37c.notion.site/Day01-ece0c64024fd486ba4b6a3ce573701f5)
 - [Day02](https://glaze-lavender-37c.notion.site/Day02-25b9e1eb4bb046e19729c26f795a176c)

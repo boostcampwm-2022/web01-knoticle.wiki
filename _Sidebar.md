@@ -22,7 +22,7 @@
 
 ## 팀 회고 및 개인 회고
 - [1주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [2주차](https://glaze-lavender-37c.notion.site/11a0c294baf94344b8ce1def0b0caa4e)
+- [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [3주차]()
 - [4주차]()
 - [5주차]()

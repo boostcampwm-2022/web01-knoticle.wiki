@@ -25,18 +25,20 @@
 
 ## 데일리 스크럼
 #### 1주차
-- [Day01](https://glaze-lavender-37c.notion.site/Day01-ece0c64024fd486ba4b6a3ce573701f5)
-- [Day02](https://glaze-lavender-37c.notion.site/Day02-25b9e1eb4bb046e19729c26f795a176c)
-- [Day03](https://glaze-lavender-37c.notion.site/Day03-83c7331217f64d9b8204e94f9f1e9957)
-- [Day04](https://glaze-lavender-37c.notion.site/Day04-0de96d066eb943f481c6c5813a4b3226)
-- [Day05](https://glaze-lavender-37c.notion.site/Day05-6344260d78ca4763a2f8c2582ee84811)
+- [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day04](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W1D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 
 #### 2주차
-- [Day01](https://glaze-lavender-37c.notion.site/Day01-3ce77edde5db4ee7bc2f8b4bbd227fab)
-- [Day02](https://glaze-lavender-37c.notion.site/Day02-752ea431849548f487239c0eb93e2f6f)
-- [Day03](https://glaze-lavender-37c.notion.site/Day03-f7ef0f27b61745ae988712f9e66bd3a4)
-- [Day04](https://glaze-lavender-37c.notion.site/Day04-e503c16dc9c5446d92fc123431755445)
-- [Day05](https://glaze-lavender-37c.notion.site/Day05-b4f7c78ffcd04ee49514aa61b0099af6)
+- [Day01]()
+- [Day02]()
+- [Day03]()
+- [Day04]()
+- [Day05]()
+
 
 #### 3주차
 - [Day01]()

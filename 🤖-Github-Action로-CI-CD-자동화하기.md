@@ -303,6 +303,6 @@ jobs:
 ## 🤔 추가하고 싶은 점
 
 - Lighthouse 지표 외에 다른 지표도 받아보면 좋을 것 같습니다.
-    - 구글 [[Page Speed Insight](https://pagespeed.web.dev/)](https://pagespeed.web.dev/)는 웹 페이지에서 사용자의 환경 품질에 대한 평가 점수를 제공합니다. PR 코멘트에 해당 리포트로 확인할 수 있게 추가할 예정입니다.
+    - 구글 [Page Speed Insight](https://pagespeed.web.dev/)는 웹 페이지에서 사용자의 환경 품질에 대한 평가 점수를 제공합니다. PR 코멘트에 해당 리포트로 확인할 수 있게 추가할 예정입니다.
 - CI 과정에서 테스트 코드를 실행하는 과정도 필요해보입니다.
     - 테스트 코드가 작성되면 이 과정도 추가할 예정입니다.

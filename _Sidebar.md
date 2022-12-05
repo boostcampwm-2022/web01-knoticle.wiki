@@ -12,7 +12,7 @@
 - [📆 개발 일정](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%93%86-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
 - [🗂️ ERD](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%97%82%EF%B8%8F-ERD)
 - [🧮 API 명세서](https://documenter.getpostman.com/view/23709040/2s8YmKR3db)
-- [📤 기술공유] (https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%93%A4-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+- [📤 기술공유](https://github.com/boostcampwm-2022/web01-knoticle/wiki/%F0%9F%93%A4-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
 
 ## 🏃‍♀️ 스프린트
 - [2주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)

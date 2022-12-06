@@ -220,7 +220,7 @@ module.exports = {
 
 뒤에 **Format Lighthouse Score** 스텝과 **Comment Lighthouse Report** 스텝에서는 보고서를 포매팅해서 코멘트로 남겨주는 작업을 수행합니다.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/43647a1c-ebe3-439d-8a82-395dccafbfe9/Untitled.png)
+![image](https://user-images.githubusercontent.com/26927792/205918546-c94e8b44-efa1-4aae-af4c-a2fe1c16c697.png)
 
 ## ⚙️ 백엔드의 CI
 

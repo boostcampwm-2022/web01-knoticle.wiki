@@ -145,4 +145,4 @@ ORDER BY relevance DESC;
 
 ## 📒 Knoticle의 검색 기능
 
-https://user-images.githubusercontent.com/26927792/206566419-490db574-3b54-4f6c-84d4-1929746006e2.mov
+![GIF](https://user-images.githubusercontent.com/26927792/206612360-1ab5ed8d-9612-4ca1-9a98-6d2c3ef10e7e.gif)

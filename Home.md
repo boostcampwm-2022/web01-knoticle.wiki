@@ -26,34 +26,6 @@
 
 <br>
 
-## 🧑‍💻 팀원 소개
-
-### **J027 김도현**
-
-
-<img src="https://user-images.githubusercontent.com/67371123/206835254-92cbdc1a-90fe-4cd1-ab6e-9d86e0d5ae16.jpeg" width="300" height="300"/>
-
-
-[@doputer](https://github.com/doputer)
-
-### **J037 김민형**
-
-<img src="https://user-images.githubusercontent.com/67371123/206835268-ce60ee23-51f0-471d-825c-fc3065c345cc.png" width="300" height="300"/>
-
-[@MinHK4](https://github.com/MinHK4)
-
-### **J090 박현기**
-
-<img src="https://user-images.githubusercontent.com/67371123/206835275-29c4d230-fcfc-49e0-a66e-cf7579045391.jpeg" width="300" height="300"/>
-
-[@ParkHyeonKi](https://github.com/parkhyeonki)
-
-### **J179 정다현**
-
-<img src="https://user-images.githubusercontent.com/67371123/206835399-84b9584c-335f-472a-8dfd-261676d5ed25.jpg" width="300" height="300"/>
-
-[@dahyeon405](https://github.com/dahyeon405)
-
 ## 🚀 주요 기능 소개
 
 ### 마크다운 에디터

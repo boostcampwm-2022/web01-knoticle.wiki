@@ -36,7 +36,8 @@
 - 미리보기를 통해서 작성 중인 글이 실제로 어떻게 보일지 동시에 확인할 수 있습니다.
 - 사용자의 컴퓨터에 있는 이미지 파일을 복사해 넣을 수 있습니다.
 
-[[화면 기록 2022-12-02 02.14.42.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61798b9a-71d0-4243-84f6-d401fe1ea550/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.14.42.mov)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61798b9a-71d0-4243-84f6-d401fe1ea550/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.14.42.mov)
+<img src="https://user-images.githubusercontent.com/67371123/206836274-98a7f1e1-c112-4115-8251-f95174f44e91.png" width="800" height="600"/>
+
 
 ### 스크랩
 
@@ -45,7 +46,8 @@
 - 마음에 드는 글을 읽었다면 사용자가 가지고 있는 어떤 책으로든 스크랩할 수 있습니다.
 - 스크랩한 글의 순서를 자유롭게 변경할 수 있습니다.
 
-[[화면 기록 2022-12-02 02.18.29.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8fa46ad6-8ca0-4980-bca7-511f310c8b7d/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.18.29.mov)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8fa46ad6-8ca0-4980-bca7-511f310c8b7d/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.18.29.mov)
+<img src="https://user-images.githubusercontent.com/67371123/206836356-93caa4e4-f081-4986-95fa-b29a11ed9b6d.png" width="800" height="600"/>
+
 
 ### 북마크
 
@@ -55,7 +57,7 @@
 - 북마크한 책들은 나의 서재에서 확인할 수 있습니다.
 - 다른 사람의 서재에 들어가서 그 사람이 북마크한 책들을 모아볼 수 있는 기능을 제공합니다.
 
-[[화면 기록 2022-12-02 02.04.27.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3fccb082-b618-4d84-ac84-b1185038d274/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.04.27.mov)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3fccb082-b618-4d84-ac84-b1185038d274/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.04.27.mov)
+<img src="https://user-images.githubusercontent.com/67371123/206836336-71d7cdb8-b279-4656-8d56-6e66803510a3.png" width="800" height="600"/>
 
 ### 검색
 
@@ -64,7 +66,7 @@
 - 내가 학습하고자 하는 키워드가 포함된 책과 글을 검색해서 원하는 것들만 모아볼 수 있습니다.
 - 로그인한 사용자라면 자신의 책과 글에서만 검색할 수 있는 기능을 제공합니다.
 
-[[화면 기록 2022-12-02 02.20.08.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ee60cfca-6e17-4a82-b699-e08f55c51f66/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.20.08.mov)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ee60cfca-6e17-4a82-b699-e08f55c51f66/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.20.08.mov)
+<img src="https://user-images.githubusercontent.com/67371123/206836376-79e355dd-91cf-4bc6-9526-16ac8a85eb62.png" width="800" height="600"/>
 
 ## ⚒ 기술 스택
 

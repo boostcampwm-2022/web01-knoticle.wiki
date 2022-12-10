@@ -94,12 +94,6 @@
 
 [[화면 기록 2022-12-02 02.20.08.mov](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ee60cfca-6e17-4a82-b699-e08f55c51f66/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.20.08.mov)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ee60cfca-6e17-4a82-b699-e08f55c51f66/%E1%84%92%E1%85%AA%E1%84%86%E1%85%A7%E1%86%AB_%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8_2022-12-02_02.20.08.mov)
 
-## 🐯 고민했던 것들
-
-[[북마크 기능 개발기](https://www.notion.so/d8c42d165b5944bcbae5bf6f68e48dcc)](https://www.notion.so/d8c42d165b5944bcbae5bf6f68e48dcc)
-
-[[Github Action로 CI/CD 자동화하기](https://www.notion.so/Github-Action-CI-CD-7b60f44c7d20400e948f5462a55f6812)](https://www.notion.so/Github-Action-CI-CD-7b60f44c7d20400e948f5462a55f6812)
-
 ## ⚒ 기술 스택
 
 ## Common

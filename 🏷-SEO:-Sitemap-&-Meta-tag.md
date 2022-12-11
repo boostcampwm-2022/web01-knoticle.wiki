@@ -239,8 +239,6 @@ export const getServerSideProps = async (context: GetServerSidePropsContext) => 
 - robots.txt 파일을 사용하여 **크롤링 트래픽을 관리**하거나(서버에 Google 크롤러의 요청으로 인한 과부하가 발생할 것으로 생각되는 경우) **사이트에서 중요하지 않은 페이지 또는 비슷한 페이지의 크롤링을 방지**할 수 있다.
     - 웹페이지가 Google에 표시되는 것을 방지하기 위한 메커니즘이 아니다.
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7cacc0da-52e4-45f6-83c3-d2f2f54a3448/Untitled.png)
-        
 - sitemap.xml의 위치를 등록하여 sitemap이 어딨는지 알려준다.
 
 ### robots.txt 작성

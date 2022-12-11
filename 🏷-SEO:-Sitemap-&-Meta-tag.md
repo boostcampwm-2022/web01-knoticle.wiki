@@ -1,6 +1,8 @@
-## SEO 기본 가이드
 
----
+> Knoticle 서비스에는 유저들이 작성한 다양한 글이 존재한다. 이러한 글들이 검색 엔진에 노출되도록, 검색 엔진 최적화(SEO)를 하는 것이 주요한 목표 중 하나다. 본문에서는 SEO를 위해 Sitemap과 Meta tag를 작성한 과정에 대해 소개하도록 하겠다.
+
+
+## SEO 기본 가이드
 
 [Google의 SEO 기본 가이드](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=ko) 에 따르면 다음과 같은 부분들을 개선할 수 있다.
 
@@ -9,8 +11,6 @@
 3. robots.txt
 
 # Sitemap
-
----
 
 ### 사이트맵이란?
 

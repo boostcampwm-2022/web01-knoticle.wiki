@@ -1,7 +1,3 @@
-# HTTP에서 HTTPS로 배포하기
-
-
-
 ### SSL이란?
 
 SSL(SecureSocketsLayer)은 통신 암호화입니다.

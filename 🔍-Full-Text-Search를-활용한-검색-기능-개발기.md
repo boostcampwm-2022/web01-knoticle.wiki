@@ -145,4 +145,31 @@ ORDER BY relevance DESC;
 
 ## 📒 Knoticle의 검색 기능
 
+Knoticle 서비스에서는 글(article)과 책(book) 테이블에서 Full-Text Search를 사용했는데, 글에서는 글의 제목(title)과 내용(content)에, 책에서는 책의 제목(title)에 인덱스를 걸어서 활용했습니다.
+
+저희가 사용 중인 Prisma ORM에서는 다음과 같은 방법으로 이용할 수 있습니다.
+
+```tsx
+const articles = await prisma.article.findMany({
+  select: { ... },
+  where: {
+    title: {
+      search: `${query}*`,
+    },
+    content: {
+      search: `${query}*`,
+    },
+  },
+  orderBy: {
+    _relevance: {
+      fields: ['title', 'content'],
+      sort: 'desc',
+      search: `${query}*`,
+    },
+  },
+});
+```
+
+WHERE 절에서 `search` 키워드를 통해 Full-Text Search를 사용할 수 있고, ORDER BY 절에서 `_relevance` 키워드를 통해 관련성 순으로 정렬할 수 있습니다.
+
 ![GIF](https://user-images.githubusercontent.com/26927792/206612360-1ab5ed8d-9612-4ca1-9a98-6d2c3ef10e7e.gif)

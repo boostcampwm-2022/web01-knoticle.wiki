@@ -19,6 +19,7 @@
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [4주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [5주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+- [6주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
 ## 🎣 멘토님 미팅
 - [1주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
@@ -26,6 +27,7 @@
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [4주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [5주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/5%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [6주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/6%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 ## 🌜 팀 회고 및 개인 회고
 - [1주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
@@ -33,6 +35,7 @@
 - [3주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [4주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [5주차](https://github.com/boostcampwm-2022/web01-knoticle/wiki/5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [6주차]()
 
 ## 🌞 데일리 스크럼
 #### 1️⃣주차
@@ -73,10 +76,10 @@
 - [Day06](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W5D6-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 #### 6️⃣주차
-- [Day01]()
-- [Day02]()
-- [Day03]()
-- [Day04]()
-- [Day05]()
+- [Day01](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W6D1-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day02](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W6D2-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day03](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W6D3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day04](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W6D4-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day05](https://github.com/boostcampwm-2022/web01-knoticle/wiki/W6D5-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
